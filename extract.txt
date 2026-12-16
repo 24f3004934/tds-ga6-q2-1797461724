@@ -1,0 +1,11 @@
+import json
+import requests
+
+# Extraction script for interactive chart
+assignment_id = "GA6-Q2"
+values = {}
+
+# Fetch chart and parse values
+# Save as report.json
+output = {"assignment": assignment_id, "values": values}
+print(json.dumps(output))
